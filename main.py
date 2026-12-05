@@ -6,7 +6,7 @@ string; the program only writes it out.
 
 import os
 
-LINE = "Don't buy it - in three hours it dumps 40% and you spend the next month explaining the chart to yourself at 3 a.m."
+LINE = "That coin at $0.42 is $0.09 by Friday - close the tab now and keep the rent money in your pocket."
 
 
 def main() -> None:
